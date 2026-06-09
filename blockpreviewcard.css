@@ -1,0 +1,101 @@
+body{
+  font-family: "figtree",sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background-color: hsl(47, 88%, 63%);
+}
+
+.main-container{
+  height: 560px;
+  width: 440px;
+  border-radius: 30px;
+  box-shadow: 7px 7px 1px rgba(0,0,0,0.9);
+  padding: 20px 10px 20px 10px;
+  background-color: white;
+}
+
+p{
+  margin: 0;
+}
+
+.cont{
+  height: 580px;
+}
+.image-box{
+  display: flex;
+  justify-content: center;
+  padding-bottom: 5px;
+}
+
+.image-pic{
+  width: 430px;
+  border-radius: 20px;
+}
+
+.text-box{
+  padding: 0 10px 0 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  width: 350px;
+  height: 240px;
+}
+
+.learning{
+  display: flex;
+  justify-content: center;
+  padding: 8px 12px 8px 12px;
+  border-radius: 4px;
+  background-color: hsl(47, 88%, 63%);
+  width: 90px;
+  font-weight: 950;
+  font-size: 16px;
+}
+
+.date{
+  font-weight: 500;
+  font-size:16px;
+}
+
+.html{
+  font-size: 25px;
+  font-weight: 950;
+}
+
+.words{
+  font-size: 16px;
+  color:hsl(0, 0%, 42%);
+  font-weight: 500px;
+}
+
+.profile{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-left: 10px;
+}
+
+.greg-pic{
+  width: 45px;
+  cursor:pointer;
+  transition:opacity 0.5s;
+}
+
+.greg-pic:hover{
+  opacity:0.6;
+}
+
+.greg-font{
+  font-weight: 950;
+  padding-left: 17px;
+  font-size: 16px;
+  cursor: pointer;
+  transition:opacity 1s;
+}
+
+.greg-font:hover{  
+  opacity: 0.6;
+}
